@@ -75,3 +75,4 @@ Yes. The combined patch exposes the same keyswitch layout as the individual sect
 Soundiron and Olympus Elements are trademarks of Soundiron LLC. Kontakt and Native Access are trademarks of Native Instruments GmbH. Windows is a trademark of Microsoft Corporation. This page describes the Windows release of the library and is not affiliated with or endorsed by Soundiron or Native Instruments.
 
 <!-- m:246c756b59 -->
+
